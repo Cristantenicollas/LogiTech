@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f4f6f8;color:#222}
+.topo{background:#1f3a5f;color:#fff;padding:12px 24px;display:flex;justify-content:space-between;align-items:center}
+.topo h1{font-size:1.2rem;margin:0}
+.topo a{color:#fff;margin-left:16px;text-decoration:none}
+.conteudo{max-width:960px;margin:24px auto;padding:0 16px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:8px 10px;border-bottom:1px solid #e2e6ea;text-align:left}
+th{background:#e9eef3}
+.acoes{display:flex;gap:8px;align-items:center}
+.acoes form{margin:0;display:inline}
+form label{display:block;margin-top:12px;font-weight:600}
+form input[type=text],form textarea,form select{width:100%;padding:8px;border:1px solid #bbb;border-radius:4px}
+button,.botoes a{padding:8px 14px;border:0;border-radius:4px;background:#1f3a5f;color:#fff;cursor:pointer;text-decoration:none}
+button.perigo{background:#b3261e;padding:4px 10px}
+.botoes{margin-top:16px;display:flex;gap:12px;align-items:center}
+.botoes a{background:#6b7785}
+.filtros{margin:12px 0;display:flex;gap:8px;flex-wrap:wrap}
+.botao-filtro{padding:6px 12px;border:1px solid #1f3a5f;border-radius:16px;color:#1f3a5f;text-decoration:none;background:#fff}
+.botao-filtro.ativo{background:#1f3a5f;color:#fff}
+.alerta{padding:10px 14px;border-radius:4px;margin:12px 0}
+.alerta.sucesso{background:#d9f2e0;border:1px solid #2e7d32}
+.alerta.erro{background:#fde0de;border:1px solid #b3261e}
+.alerta ul{margin:0;padding-left:18px}
+.vazio{color:#666}
